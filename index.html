@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="RoshFlow — your personal AI assistant.">
+  <title>RoshFlow AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><span class="brand-wordmark">ROSHFLOW</span></div>
+      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+      <div class="side-label">YOUR CHATS</div>
+      <div class="history" id="history"><div class="empty-history">Your conversations will appear here.</div></div>
+      <div class="sidebar-bottom"><div class="avatar">R</div><div><strong>RoshFlow Assistant</strong><small>Personal AI workspace</small></div><span class="online-dot"></span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="model-pill"><span class="status-dot"></span> RoshFlow Assistant <span class="chevron">⌄</span></div>
+        <button class="top-action" id="clearChat" title="Clear current chat">↻ <span>Clear</span></button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb"><div class="orb-core">✦</div><span class="orb-ring ring-one"></span><span class="orb-ring ring-two"></span></div>
+          <div class="eyebrow">YOUR AI, READY WHEN YOU ARE</div>
+          <h1>What can I help<br><span>you with today?</span></h1>
+          <p>Ask anything, explore an idea, or get help with a task.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple words."><span>✧</span><b>Learn something</b><small>Explain a topic simply</small></button>
+            <button class="suggestion" data-prompt="Help me plan and organise my week."><span>▦</span><b>Plan my day</b><small>Turn ideas into a plan</small></button>
+            <button class="suggestion" data-prompt="Help me write a clear and professional message."><span>✎</span><b>Write something</b><small>Make words work better</small></button>
+            <button class="suggestion" data-prompt="Give me a creative idea for a project."><span>✦</span><b>Get creative</b><small>Explore new possibilities</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Message RoshFlow..." maxlength="20000" aria-label="Message RoshFlow"></textarea>
+          <div class="composer-bottom"><span class="composer-hint">RoshFlow can make mistakes. Check important information.</span><button class="send-button" id="sendButton" type="submit" aria-label="Send message">↑</button></div>
+        </form>
+        <div class="footer-note">Powered by an AI model · Your API key stays on the server</div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
